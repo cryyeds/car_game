@@ -214,7 +214,7 @@ menus. The bindings are not saved to a file.
 
 ## Testing and debugging
 
-I tested in two ways:
+We tested in two ways:
 
 - Playing the game and watching how the cars behave.
 - Running the game without a window (headless) with a script that drove the player car
@@ -237,7 +237,7 @@ I tested in two ways:
 - Simple AI (aim at the next point) can already look like racing.
 - How to split a project into small files so that every file has one job.
 
-## Future improvements
+## Future improvements 
 
 - More tracks and a track selection menu
 - Save the car style, key bindings and best lap times to a file

@@ -245,3 +245,4 @@ We tested in two ways:
 - Pickups or boosts, and engine sounds
 - A minimap and a "wrong way" warning
 - Let the race keep going until all cars finish
+- A playable browser version for everyone to enjoy!
